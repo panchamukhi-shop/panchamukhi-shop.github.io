@@ -173,7 +173,7 @@ nav a span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 #toast{position:fixed;left:50%;top:78px;transform:translateX(-50%);background:#16231a;color:#fff;padding:10px 18px;border-radius:99px;z-index:40;font-weight:600;font-size:14px;white-space:nowrap}
 #toast[hidden]{display:none}
 /* lock */
-#lock{position:fixed;inset:0;z-index:50;background:#fff;overflow:auto}
+#lock{position:fixed;inset:0;z-index:50;background:#fff;overflow:auto}#ask{z-index:60}
 #lock[hidden]{display:none}
 .lockart{width:100%;height:auto;aspect-ratio:400/200;display:block}
 .lockin{max-width:400px;margin:-14px auto 0;position:relative;background:#fff;border-radius:24px 24px 0 0;padding:20px 20px 24px;text-align:center;min-height:calc(100vh - 50vw)}
@@ -351,7 +351,7 @@ saved:['Saved','సేవ్ అయింది'],billSaved:['Bill saved, stock 
 expiredNote:['Expired stock is not sold in bills.','గడువు ముగిసిన స్టాక్ బిల్లులో అమ్మబడదు.'],startHint:['Start here: add your products, then press “New stock arrived” to enter the stock in the shop.','ఇక్కడ మొదలుపెట్టండి: మీ ఉత్పత్తులు జోడించి, “కొత్త స్టాక్ వచ్చింది” నొక్కి స్టాక్ నమోదు చేయండి.'],noBills:['No bills for this period.','ఈ కాలానికి బిల్లులు లేవు.'],noRecv:['No stock received in this period.','ఈ కాలంలో స్టాక్ రాలేదు.'],noMatch:['No products match.','సరిపోలే ఉత్పత్తులు లేవు.'],items:['Items','ఐటమ్స్'],thanks:['Thank you','ధన్యవాదాలు'],
 share:['Share on WhatsApp','వాట్సాప్‌లో పంపు'],print:['Print / Save PDF','ప్రింట్ / PDF సేవ్'],backup:['Save backup file','బ్యాకప్ ఫైల్ సేవ్ చేయి'],restore:['Restore from backup','బ్యాకప్ నుండి తిరిగి తెచ్చు'],backupHint:['All data is saved on this phone. Save a backup file every week to Google Drive or WhatsApp, so nothing is lost if the phone is lost or changed.','డేటా అంతా ఈ ఫోన్‌లో సేవ్ అవుతుంది. ఫోన్ పోయినా మారినా డేటా పోకుండా, ప్రతి వారం బ్యాకప్ ఫైల్‌ను Google Drive లేదా వాట్సాప్‌లో సేవ్ చేయండి.'],sureRestore:['Replace all data in the app with this backup?','యాప్‌లోని డేటా మొత్తం ఈ బ్యాకప్‌తో మార్చాలా?'],yesRestore:['Yes, restore','అవును, తెచ్చు'],badFile:['This is not a backup file of this app.','ఇది ఈ యాప్ బ్యాకప్ ఫైల్ కాదు.'],restored:['Backup restored','బ్యాకప్ తిరిగి వచ్చింది'],
 sample:['Load sample data','నమూనా డేటా లోడ్ చేయి'],sampleHint:['Try the app with made-up products, stock and bills. Delete all data before real use.','తయారు చేసిన ఉత్పత్తులు, స్టాక్, బిల్లులతో యాప్ ప్రయత్నించండి. నిజంగా వాడే ముందు డేటా మొత్తం తొలగించండి.'],sureSample:['Replace all data with sample data?','డేటా మొత్తం నమూనా డేటాతో మార్చాలా?'],yesSample:['Yes, load sample','అవును, లోడ్ చేయి'],clearAll:['Delete all data','డేటా మొత్తం తొలగించు'],sureClear:['Delete ALL products, stock and bills? Save a backup first if you need it.','అన్ని ఉత్పత్తులు, స్టాక్, బిల్లులు తొలగించాలా? అవసరమైతే ముందు బ్యాకప్ సేవ్ చేయండి.'],sampleOn:['This is sample data. Go to Shop details → Delete all data before real use.','ఇది నమూనా డేటా. నిజంగా వాడే ముందు షాప్ వివరాలు → డేటా మొత్తం తొలగించు నొక్కండి.'],sampleLoaded:['Sample data loaded','నమూనా డేటా లోడ్ అయింది'],cleared:['All data deleted','డేటా మొత్తం తొలగించబడింది'],trial:['Try the app','యాప్ ప్రయత్నించండి'],
-welcome:['Stock, bills and expiry in one place','స్టాక్, బిల్లులు, గడువు ఒకే చోట'],setPin:['Set a 4-digit PIN','4 అంకెల PIN పెట్టండి'],confirmPin:['Enter the same PIN again','అదే PIN మళ్లీ ఇవ్వండి'],enterPin:['Enter your PIN','మీ PIN ఇవ్వండి'],oldPin:['Enter your current PIN','ప్రస్తుత PIN ఇవ్వండి'],wrongPin:['Wrong PIN. Try again.','తప్పు PIN. మళ్లీ ప్రయత్నించండి.'],mismatch:['The PINs did not match. Start again.','PIN లు సరిపోలలేదు. మళ్లీ మొదలుపెట్టండి.'],wait:['Too many tries. Wait {n} seconds.','చాలా ప్రయత్నాలు. {n} సెకన్లు ఆగండి.'],bioTitle:['Unlock Fertilizer Stock','ఎరువుల స్టాక్ తెరవండి'],usePin:['Use PIN','PIN వాడండి'],finger:['Fingerprint','వేలిముద్ర'],forgot:['Forgot PIN?','PIN మర్చిపోయారా?'],forgotNo:['This phone has no fingerprint set up, so the PIN cannot be reset. Keep your backup file safe.','ఈ ఫోన్‌లో వేలిముద్ర లేదు, కాబట్టి PIN మార్చలేము. బ్యాకప్ ఫైల్ జాగ్రత్తగా ఉంచండి.'],newPin:['Set your new PIN','కొత్త PIN పెట్టండి'],changePin:['Change PIN','PIN మార్చు'],pinSet:['PIN saved','PIN సేవ్ అయింది'],lockNow:['Lock app','యాప్ లాక్ చేయి'],security:['App lock','యాప్ లాక్'],cancelBtn:['Cancel','రద్దు'],
+welcome:['Stock, bills and expiry in one place','స్టాక్, బిల్లులు, గడువు ఒకే చోట'],setPin:['Set a 4-digit PIN','4 అంకెల PIN పెట్టండి'],confirmPin:['Enter the same PIN again','అదే PIN మళ్లీ ఇవ్వండి'],enterPin:['Enter your PIN','మీ PIN ఇవ్వండి'],oldPin:['Enter your current PIN','ప్రస్తుత PIN ఇవ్వండి'],wrongPin:['Wrong PIN. Try again.','తప్పు PIN. మళ్లీ ప్రయత్నించండి.'],mismatch:['The PINs did not match. Start again.','PIN లు సరిపోలలేదు. మళ్లీ మొదలుపెట్టండి.'],wait:['Too many tries. Wait {n} seconds.','చాలా ప్రయత్నాలు. {n} సెకన్లు ఆగండి.'],bioTitle:['Unlock Fertilizer Stock','ఎరువుల స్టాక్ తెరవండి'],usePin:['Use PIN','PIN వాడండి'],finger:['Fingerprint','వేలిముద్ర'],forgot:['Forgot PIN?','PIN మర్చిపోయారా?'],forgotWeb:['Forgot PIN on this website: the only way is to erase this browser\'s data and PIN and start again. Restore your backup file after. Erase now?','వెబ్‌సైట్‌లో PIN మర్చిపోతే: ఈ బ్రౌజర్ డేటా, PIN తొలగించి మళ్ళీ మొదలుపెట్టాలి. తర్వాత బ్యాకప్ ఫైల్ రీస్టోర్ చేయండి. ఇప్పుడు తొలగించాలా?'],yesErase:['Yes, erase','అవును, తొలగించు'],forgotNo:['This phone has no fingerprint set up, so the PIN cannot be reset. Keep your backup file safe.','ఈ ఫోన్‌లో వేలిముద్ర లేదు, కాబట్టి PIN మార్చలేము. బ్యాకప్ ఫైల్ జాగ్రత్తగా ఉంచండి.'],newPin:['Set your new PIN','కొత్త PIN పెట్టండి'],changePin:['Change PIN','PIN మార్చు'],pinSet:['PIN saved','PIN సేవ్ అయింది'],lockNow:['Lock app','యాప్ లాక్ చేయి'],security:['App lock','యాప్ లాక్'],cancelBtn:['Cancel','రద్దు'],
 bag:['Bag','బస్తా'],bottle:['Bottle','బాటిల్'],can:['Can','డబ్బా'],packet:['Packet','ప్యాకెట్'],kg:['Kg','కిలో'],litre:['Litre','లీటర్'],box:['Box','పెట్టె']};
 
 Object.assign(W,{settings:['Settings','సెట్టింగ్స్'],logout:['Logout','లాగౌట్'],overview:['Stock overview','స్టాక్ సారాంశం'],seeAll:['See all','అన్నీ చూడు'],farmerDetails:['Farmer details','రైతు వివరాలు'],addStockShort:['Add stock','స్టాక్ జోడించు'],today2:['Today','ఈరోజు'],month2:['This month','ఈ నెల'],entriesBtn:['Entries','ఎంట్రీలు'],newStock:['New stock','కొత్త స్టాక్'],company:['Company','కంపెనీ'],fertBill:['Fertilizer bill','ఎరువుల బిల్లు'],pestBill:['Pesticide bill','పురుగుమందుల బిల్లు'],splitNote:['Fertilizer and pesticide are billed separately: {a}','ఎరువులు, పురుగుమందులకు వేర్వేరు బిల్లులు: {a}'],twoBills:['2 bills saved, stock updated','2 బిల్లులు సేవ్ అయ్యాయి, స్టాక్ అప్‌డేట్ అయింది'],cashRecv:['Cash received from farmer ₹','రైతు ఇచ్చిన నగదు ₹'],cashHint:['Only for working out change. Not printed on the bill.','చిల్లర లెక్కకు మాత్రమే. బిల్లులో ముద్రించబడదు.'],giveBack:['Give back {n}','తిరిగి ఇవ్వాలి {n}'],stillDue:['Still to take {n}','ఇంకా తీసుకోవాలి {n}'],editBill:['Edit bill details','బిల్లు వివరాలు మార్చు'],restoreOrig:['Restore original','అసలు వివరాలు'],sureRestoreOrig:['Put back the original details from the paper bill?','పేపర్ బిల్లులోని అసలు వివరాలు తిరిగి పెట్టాలా?'],errGstin:['GSTIN is not correct. It has 15 letters and numbers, like 29ABCDE1234F1Z5.','GSTIN సరిగా లేదు. 15 అక్షరాలు/అంకెలు ఉండాలి, ఉదా 29ABCDE1234F1Z5.'],errPan:['PAN is not correct. It has 10 letters and numbers, like ABCDE1234F.','PAN సరిగా లేదు. 10 అక్షరాలు/అంకెలు ఉండాలి, ఉదా ABCDE1234F.'],makingPic:['Making bill picture…','బిల్లు చిత్రం తయారవుతోంది…'],aadhaar:['Aadhaar number (optional)','ఆధార్ నంబర్ (ఐచ్ఛికం)'],errPhone:['Phone number must be 10 digits.','ఫోన్ నంబర్ 10 అంకెలు ఉండాలి.'],errAadhaar:['Aadhaar number must be 12 digits.','ఆధార్ నంబర్ 12 అంకెలు ఉండాలి.'],billDetails:['Bill details','బిల్లు వివరాలు'],shopNameTe:['Shop name in Telugu (optional)','షాప్ పేరు తెలుగులో (ఐచ్ఛికం)'],pan:['PAN','PAN'],plNo:['Pesticide licence no.','పురుగుమందుల లైసెన్స్ నం.'],flNo:['Fertilizer licence no.','ఎరువుల లైసెన్స్ నం.'],stateL:['State','రాష్ట్రం'],dealsIn:['Dealers in','డీలర్లు'],jurisd:['Jurisdiction (town)','న్యాయ పరిధి (పట్టణం)'],buyerGstin:['Farmer GSTIN (if any)','రైతు GSTIN (ఉంటే)'],selName:['Select product name','ఉత్పత్తి పేరు ఎంచుకోండి'],selCo:['Select company','కంపెనీ ఎంచుకోండి'],addNewName:['+ Add new name','+ కొత్త పేరు జోడించు'],addNewCo:['+ Add new company','+ కొత్త కంపెనీ జోడించు'],newNameL:['New product name','కొత్త ఉత్పత్తి పేరు'],newCoL:['New company name','కొత్త కంపెనీ పేరు'],rmFromList:['Remove “{n}” from the list','“{n}” ను జాబితా నుండి తీసివేయి'],coHint:['Type or tap a company','కంపెనీ రాయండి లేదా నొక్కండి'],tapCo:['Tap a company','ఒక కంపెనీ నొక్కండి'],newCo:['New company — it will be saved for next time','కొత్త కంపెనీ — తర్వాతి సారి కోసం సేవ్ అవుతుంది'],pickHint:['Type product or company name','ఉత్పత్తి లేదా కంపెనీ పేరు రాయండి'],noMatchP:['No product found. Add it in Stock first.','ఉత్పత్తి దొరకలేదు. ముందు స్టాక్‌లో జోడించండి.'],mrp:['MRP ₹ (printed on pack)','MRP ₹ (ప్యాక్ పై ముద్రించినది)'],gstPct:['GST %','GST %'],hsn:['HSN code','HSN కోడ్'],gstin:['Shop GSTIN','షాప్ GSTIN'],extraDisc:['Extra discount on total ₹','మొత్తంపై అదనపు తగ్గింపు ₹'],discL:['Discount','తగ్గింపు'],savedMrp:['Farmer saved {n} on MRP','MRP పై రైతుకు {n} ఆదా'],subtotal:['Subtotal','ఉప మొత్తం'],taxInv:['Tax invoice','పన్ను ఇన్వాయిస్'],taxable:['Taxable value','పన్ను విధించదగిన విలువ'],gstTotal:['GST collected','వసూలైన GST'],gstIncl:['Prices include GST','ధరల్లో GST కలిసి ఉంది'],discGiven:['Discount given','ఇచ్చిన తగ్గింపు'],errDisc:['Extra discount cannot be more than the bill.','అదనపు తగ్గింపు బిల్లు కంటే ఎక్కువ కాకూడదు.'],gstSum:['GST summary','GST సారాంశం'],rateL:['Rate','ధర'],scan:['Scan','స్కాన్'],scanBottle:['Scan bottle','బాటిల్ స్కాన్'],barcode:['Barcode','బార్‌కోడ్'],bcHint:['Scan or type the number','స్కాన్ చేయండి లేదా నంబర్ రాయండి'],newBc:['New barcode','కొత్త బార్‌కోడ్'],whichBottle:['Which bottle product is this? Tap it once to link this barcode. After that, scanning finds it straight away.','ఇది ఏ బాటిల్ ఉత్పత్తి? ఒకసారి నొక్కితే ఈ బార్‌కోడ్ జతవుతుంది. తర్వాత స్కాన్ చేస్తే వెంటనే దొరుకుతుంది.'],addBottle:['Add new bottle product','కొత్త బాటిల్ ఉత్పత్తి జోడించు'],noBottles:['All bottle products already have a barcode.','అన్ని బాటిల్ ఉత్పత్తులకు బార్‌కోడ్ ఉంది.'],linked:['Barcode linked','బార్‌కోడ్ జతయింది'],addedBill:['Added to bill: {p}','బిల్లులో జోడించబడింది: {p}'],scanFail:['The scanner could not start. Update Google Play services and try again.','స్కానర్ ప్రారంభం కాలేదు. Google Play services అప్‌డేట్ చేసి మళ్లీ ప్రయత్నించండి.'],toBill:['Add to bill','బిల్లులో జోడించు'],nearestExp:['Nearest expiry','దగ్గరి గడువు'],bcUsed:['This barcode is already linked to {p}.','ఈ బార్‌కోడ్ ఇప్పటికే {p} కి జతయింది.'],notBottle:['This barcode belongs to {p}, which is not a bottle product.','ఈ బార్‌కోడ్ {p} ది, అది బాటిల్ ఉత్పత్తి కాదు.'],nameHint:['Type a name or tap one below','పేరు రాయండి లేదా కింద ఒకటి నొక్కండి'],tapName:['Tap a name','ఒక పేరు నొక్కండి'],newName:['New name — it will be saved for next time','కొత్త పేరు — తర్వాతి సారి కోసం సేవ్ అవుతుంది'],noNames:['Type the name above. It will be saved here for next time.','పైన పేరు రాయండి. తర్వాతి సారి కోసం ఇక్కడ సేవ్ అవుతుంది.'],sureName:['Remove this name from the list?','ఈ పేరును జాబితా నుండి తీసివేయాలా?'],copyShort:['Copy','కాపీ'],allMonths:['All months','అన్ని నెలలు'],inL:['In','వచ్చింది'],outL:['Sold','అమ్మింది'],nowL:['Now','ఇప్పుడు'],stockL:['Stock','స్టాక్']});
@@ -555,8 +555,19 @@ function picon(p){
 
 /* ---------- app lock (phone app only): PIN kept as a salted hash by the phone, fingerprint by Android ---------- */
 const L={mode:'enter',pin:'',first:'',fails:0,until:0,reset:false,change:false};
+/* PIN store: phone app bridge, or this browser on the plain website (screen lock only) */
+function sha256(m){const K=[],H=[];let n=2,c=0;const f=x=>(x-(x|0))*4294967296|0;while(c<64){let pr=1;for(let i=2;i*i<=n;i++)if(n%i==0){pr=0;break}if(pr){if(c<8)H[c]=f(Math.pow(n,1/2));K[c++]=f(Math.pow(n,1/3))}n++}
+  const b=unescape(encodeURIComponent(m)),l=b.length*8,w=[];for(let i=0;i<b.length;i++)w[i>>2]|=b.charCodeAt(i)<<(24-(i%4)*8);w[l>>5]|=0x80<<(24-l%32);w[((l+64>>9)<<4)+15]=l;
+  const r=(x,y)=>x>>>y|x<<(32-y);let h=H.slice();for(let j=0;j<w.length;j+=16){const W=[],a=h.slice();for(let i=0;i<64;i++){W[i]=i<16?w[j+i]|0:(r(W[i-2],17)^r(W[i-2],19)^W[i-2]>>>10)+W[i-7]+(r(W[i-15],7)^r(W[i-15],18)^W[i-15]>>>3)+W[i-16]|0;
+  const t1=a[7]+(r(a[4],6)^r(a[4],11)^r(a[4],25))+(a[4]&a[5]^~a[4]&a[6])+K[i]+W[i]|0,t2=(r(a[0],2)^r(a[0],13)^r(a[0],22))+(a[0]&a[1]^a[0]&a[2]^a[1]&a[2])|0;a.unshift(t1+t2|0);a[4]=a[4]+t1|0;a.pop()}h=h.map((x,i)=>x+a[i]|0)}
+  return h.map(x=>(x>>>0).toString(16).padStart(8,'0')).join('')}
+const WebLock={web:true,hasPin:()=>{try{return!!localStorage.getItem('fs-pin')}catch(e){return false}},
+  checkPin:p=>{try{const o=JSON.parse(localStorage.getItem('fs-pin'));return!!o&&sha256(o.s+p)===o.h}catch(e){return false}},
+  setPin:p=>{const a=new Uint8Array(16);crypto.getRandomValues(a);const s=[...a].map(x=>x.toString(16).padStart(2,'0')).join('');localStorage.setItem('fs-pin',JSON.stringify({s,h:sha256(s+p)}))},
+  canBio:()=>false,bioAuth:()=>{}};
+const LKA=()=>window.Android||(window.claude?.use?null:WebLock);
 function showLock(change){
-  const A=window.Android;if(!A||!A.hasPin)return;
+  const A=LKA();if(!A||!A.hasPin)return;
   L.change=!!change;L.reset=false;L.pin='';L.first='';
   L.mode=change?'old':A.hasPin()?'enter':'set';
   $('#lock').hidden=false;$('#lockMsg').textContent='';drawLock();
@@ -566,7 +577,7 @@ function drawLock(){
   $('#lockShop').textContent=S.settings.name||t('title');
   $('#lockTitle').textContent=t({enter:'enterPin',old:'oldPin',set:L.reset?'newPin':'setPin',confirm:'confirmPin'}[L.mode]);
   $('#dots').innerHTML=[0,1,2,3].map(i=>`<i class="${i<L.pin.length?'f':''}"></i>`).join('');
-  const bio=L.mode==='enter'&&window.Android.canBio();
+  const bio=L.mode==='enter'&&LKA().canBio();
   $('#pad').innerHTML=[1,2,3,4,5,6,7,8,9].map(n=>`<button type="button" data-n="${n}">${n}</button>`).join('')+
     (bio?`<button type="button" class="fp" data-n="bio">${esc(t('finger'))}</button>`:L.change||L.reset?`<button type="button" class="fp" data-n="x">${esc(t('cancelBtn'))}</button>`:'<span></span>')+
     `<button type="button" data-n="0">0</button><button type="button" data-n="del" aria-label="Delete">⌫</button>`;
@@ -574,7 +585,7 @@ function drawLock(){
 }
 function unlock(){$('#lock').hidden=true;L.pin='';L.fails=0}
 function lockKey(n){
-  const A=window.Android,msg=$('#lockMsg');
+  const A=LKA(),msg=$('#lockMsg');
   if(n==='bio'){A.bioAuth(t('bioTitle'),t('usePin'));return}
   if(n==='x'){unlock();return}
   if(n==='del'){L.pin=L.pin.slice(0,-1);drawLock();return}
@@ -592,10 +603,11 @@ function lockKey(n){
 }
 $('#pad').addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(b)lockKey(b.dataset.n)});
 addEventListener('keydown',e=>{if($('#lock').hidden)return;if(/^\d$/.test(e.key))lockKey(e.key);else if(e.key==='Backspace')lockKey('del')});
-$('#forgotBtn').onclick=()=>{if(window.Android.canBio()){L.reset=true;window.Android.bioAuth(t('bioTitle'),t('cancelBtn'))}else $('#lockMsg').textContent=t('forgotNo')};
+$('#forgotBtn').onclick=async()=>{const A=LKA();if(A.web){if(!await ask(t('forgotWeb'),'yesErase'))return;try{localStorage.removeItem('fs-pin');localStorage.removeItem('fs-data')}catch(e){}location.reload();return}if(A.canBio()){L.reset=true;window.Android.bioAuth(t('bioTitle'),t('cancelBtn'))}else $('#lockMsg').textContent=t('forgotNo')};
 $('#lockLang').onclick=()=>$('#langBtn').click();
 window.onBio=ok=>{if(!ok){L.reset=false;return}if(L.reset){L.mode='set';L.pin='';L.first='';drawLock()}else unlock()};
 window.lock=()=>{if($('#lock').hidden)showLock()};
+let hidAt=0;document.addEventListener('visibilitychange',()=>{if(window.Android||!LKA())return;if(document.hidden)hidAt=Date.now();else if(hidAt&&Date.now()-hidAt>600000)window.lock()});
 
 function toast(m){const el=$('#toast');el.textContent=m;el.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>el.hidden=true,2600)}
 function note(m,bad){const el=$('#note');if(!m){el.hidden=true;return}el.hidden=false;el.textContent=m;el.className='note'+(bad?' bad':'')}
@@ -616,7 +628,7 @@ function applyLang(){
   render();if(view==='bill')renderRows();if(view==='reports')runReport();
 }
 $('#langBtn').onclick=()=>{lang=lang==='te'?'en':'te';try{localStorage.setItem('fs-lang',lang)}catch(e){}applyLang()};
-$('#logoutBtn').hidden=!(window.Android&&window.Android.hasPin);
+$('#logoutBtn').hidden=!LKA();
 $('#logoutBtn').onclick=()=>{closeModal();showLock()};
 
 /* ---------- routing ---------- */
@@ -969,12 +981,12 @@ $('#setBtn').onclick=()=>{
   <h3 style="margin:6px 0 0">${esc(t('billDetails'))}</h3>
   <div class="note" style="font-weight:500;line-height:1.5"><b>${esc(SHOP.name)}</b><br>${esc(SHOP.address)}<br>GSTIN ${esc(SHOP.gstin)} · PAN ${esc(SHOP.pan)}<br>${SHOP.lic.map(esc).join('<br>')}<br>Cell ${esc(SHOP.cell)} · ${esc(SHOP.state)} (${esc(SHOP.code)})</div><button type="button" class="btn" id="gBE">${ic('edit')}${esc(t('editBill'))}</button></div>
   <div class="acts2"><button type="button" class="btn" id="gC">${esc(t('cancel'))}</button><button type="button" class="btn pri" id="gS">${esc(t('save'))}</button></div>
-  ${A?`<h3>${esc(t('security'))}</h3><div class="two"><button type="button" class="btn" id="gK">${esc(t('changePin'))}</button><button type="button" class="btn" id="gL">${ic('logout')}${esc(t('logout'))}</button></div>`:''}
+  ${A||W?`<h3>${esc(t('security'))}</h3><div class="two"><button type="button" class="btn" id="gK">${esc(t('changePin'))}</button><button type="button" class="btn" id="gL">${ic('logout')}${esc(t('logout'))}</button></div>`:''}
   ${A||W?`<h3>${esc(t('backup'))}</h3><p class="note" style="font-weight:500">${esc(t('backupHint'))}</p><div class="two"><button type="button" class="btn acc" id="gB">${esc(t('backup'))}</button><button type="button" class="btn" id="gR">${esc(t('restore'))}</button></div>
   <h3>${esc(t('trial'))}</h3><p class="mut" style="margin:0 0 10px;font-size:14px">${esc(t('sampleHint'))}</p><div class="two"><button type="button" class="btn" id="gX">${esc(t('sample'))}</button><button type="button" class="btn bad" id="gZ">${esc(t('clearAll'))}</button></div>`:''}`);
   b.querySelector('#gC').onclick=closeModal;
   b.querySelector('#gBE').onclick=()=>{closeModal();billDetailsForm()};
-  if(A){b.querySelector('#gK').onclick=()=>{closeModal();showLock(true)};b.querySelector('#gL').onclick=()=>{closeModal();showLock()}}
+  if(A||W){b.querySelector('#gK').onclick=()=>{closeModal();showLock(true)};b.querySelector('#gL').onclick=()=>{closeModal();showLock()}}
   if(A||W){
     b.querySelector('#gX').onclick=async()=>{if(!await ask(t('sureSample'),'yesSample'))return;db.replace(sampleData(db.raw().settings));closeModal();location.hash='home';toast(t('sampleLoaded'))};
     b.querySelector('#gZ').onclick=async()=>{if(!await ask(t('sureClear')))return;db.replace({settings:db.raw().settings||{}});closeModal();location.hash='home';toast(t('cleared'))};
@@ -1144,7 +1156,7 @@ const hot=window.claude?.hot;
 hot?.snapshot?.(()=>({draft}));
 function start(d){
   if(d&&d.draft&&Array.isArray(d.draft.rows))draft=d.draft;
-  if(window.Android&&window.Android.hasPin)showLock();
+  if(LKA())showLock();
   applyLang();route();connect();
 }
 hot?.ready?hot.ready(start):start(hot?.data??{});
